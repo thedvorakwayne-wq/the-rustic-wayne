@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: the-rustic-wayne
+owner: thedvorakwayne-wq
+package: .
